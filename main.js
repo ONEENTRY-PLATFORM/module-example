@@ -43,7 +43,7 @@ api.interceptors.response.use(
             config.sent = true
 
             const { data: pair } = await axios.post(
-                `${DEVELOPER_API_HOST}/auth/refresh`,
+                `${DEVELOPER_API_HOST}/api/developer/auth/refresh`,
                 {
                     refreshToken,
                 }
